@@ -15,7 +15,7 @@ function App() {
 
     return (
         <div className="main-container">
-            <main class="container">
+            <div className="container-wrapper">
                 <div className="game-layer">
                     <h1>Welcome to Tauri + Preact + PixiJS</h1>
 
@@ -52,7 +52,7 @@ function App() {
                 <div className="pixi-layer" style={{ display: "inline-block" }}>
                     <PixiCanvas width={800} height={600} />
                 </div>
-            </main>
+            </div>
         </div>
     );
 }
